@@ -79,7 +79,7 @@ if(BUILD_FRAMEWORK)
     find_package(k4Gen REQUIRED) # Finds Gaudi, etc. again
   endif()
 
-  add_subdirectory(framework)
+  # add_subdirectory(framework)
 endif()
 
 if(BUILD_TESTING)
